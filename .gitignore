@@ -1,0 +1,41 @@
+# General Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.build/
+
+# Virtual environments
+.env
+.venv/
+venv/
+
+# Model weights & checkpoints
+*.pth
+*.pt
+models/
+checkpoints/
+outputs/
+runs/
+
+# Data
+data/
+datasets/
+*.csv
+*.tsv
+
+# Logs
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Cache
+.cache/
+wandb
